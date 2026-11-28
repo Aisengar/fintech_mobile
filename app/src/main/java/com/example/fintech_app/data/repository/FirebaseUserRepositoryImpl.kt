@@ -8,7 +8,6 @@ private const val PHONE_NUMBER_FIELD = "phoneNumber"
 
 class FirebaseUserRepositoryImpl: UserRepository{
     override fun getUserById( userId: String, onSuccess: (User) -> Unit, onError: (Exception) -> Unit ) {
-        // document("") lanza una excepción síncrona y cerraría la app
         if (userId.isEmpty()) {
             onError(Exception("El userId está vacío"))
             return
