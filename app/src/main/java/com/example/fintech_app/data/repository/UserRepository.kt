@@ -1,5 +1,4 @@
 package com.example.fintech_app.data.repository
-
 import com.example.fintech_app.data.model.User
 
 interface UserRepository {

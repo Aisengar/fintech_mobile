@@ -1,10 +1,9 @@
 package com.example.fintech_app.data.model
 
 data class User(
-    val userId:String = "",
+    val userId: String = "",
     val fullName: String = "",
     val phoneNumber: String = "",
     val email: String = "",
-    val createdAt: Long? = null
+    val createdAtMillis: Long = 0
 )
-
