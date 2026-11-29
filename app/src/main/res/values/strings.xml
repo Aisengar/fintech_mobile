@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">fintech_app</string>
+    <string name="login_error_empty_fields">Ingresa tu correo y contraseña</string>
+    <string name="login_error_failed">No se pudo iniciar sesión. Verifica tus datos e intenta de nuevo</string>
 </resources>
