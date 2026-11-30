@@ -4,7 +4,6 @@ import android.util.Log
 import androidx.compose.runtime.mutableStateOf
 import androidx.lifecycle.ViewModel
 import com.example.fintech_app.R
-import com.example.fintech_app.data.model.MoneyTransaction
 import com.example.fintech_app.data.model.User
 import com.example.fintech_app.data.model.Wallet
 import com.example.fintech_app.data.repository.AuthRepository
@@ -19,8 +18,6 @@ import com.example.fintech_app.data.repository.WalletRepository
 private const val LOG_TAG = "RegisterViewModel"
 
 private const val WELCOME_BONUS_IN_PESOS = 100000.0
-private const val SYSTEM_USER_ID = "system"
-private const val SYSTEM_NAME = "Fintech"
 
 class RegisterViewModel : ViewModel() {
 
@@ -192,15 +189,7 @@ class RegisterViewModel : ViewModel() {
         userFullName: String,
         onRegisterSuccess: () -> Unit
     ) {
-        val welcomeTransaction = MoneyTransaction(
-            senderUserId = SYSTEM_USER_ID,
-            receiverUserId = newUserId,
-            senderName = SYSTEM_NAME,
-            receiverName = userFullName,
-            amountInPesos = WELCOME_BONUS_IN_PESOS,
-            participantUserIds = listOf(SYSTEM_USER_ID, newUserId),
-            createdAtMillis = System.currentTimeMillis()
-        )
+        val welcomeTransaction = buildSystemTransaction(newUserId, userFullName, WELCOME_BONUS_IN_PESOS)
 
         transactionRepository.addTransaction(
             welcomeTransaction,

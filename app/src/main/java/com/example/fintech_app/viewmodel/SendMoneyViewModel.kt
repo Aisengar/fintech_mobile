@@ -119,15 +119,8 @@ class SendMoneyViewModel : ViewModel() {
             return
         }
 
-        val currentAmountText = amountText.value.trim()
-        // toDoubleOrNull también acepta "NaN", "1e-3" o "5d"; por eso primero solo se permiten dígitos y un punto.
-        val hasOnlyDigitsAndOnePoint = currentAmountText.all { it.isDigit() || it == '.' } &&
-            currentAmountText.count { it == '.' } <= 1
-        val amount = currentAmountText.toDoubleOrNull()
-        val decimalPart = currentAmountText.substringAfter('.', "")
-
-        // El máximo de 2 decimales también rechaza "20.000" escrito como veinte mil, que Kotlin leería como 20.0.
-        if (!hasOnlyDigitsAndOnePoint || amount == null || amount <= 0.0 || decimalPart.length > 2) {
+        val amount = parseAmountInPesos(amountText.value)
+        if (amount == null) {
             errorMessage.value = R.string.send_error_invalid_amount
             return
         }

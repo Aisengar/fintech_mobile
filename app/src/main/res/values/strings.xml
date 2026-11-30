@@ -1,5 +1,6 @@
 <resources>
-    <string name="app_name">fintech_app</string>
+    <string name="app_name">PlataYa</string>
+    <string name="app_tagline">Envía plata al instante</string>
     <string name="login_error_empty_fields">Ingresa tu correo y contraseña</string>
     <string name="login_error_failed">No se pudo iniciar sesión. Verifica tus datos e intenta de nuevo</string>
     <string name="register_error_empty_fields">Completa todos los campos</string>
@@ -20,14 +21,14 @@
     <string name="login_title">Iniciar sesión</string>
     <string name="login_email">Correo</string>
     <string name="login_password">Contraseña</string>
-    <string name="login_button">Entrar</string>
-    <string name="login_loading">Cargando…</string>
+    <string name="login_button">Ingresar</string>
     <string name="login_create_account">Crear cuenta</string>
-    <string name="home_greeting">Hola,</string>
-    <string name="home_balance_label">Tu saldo</string>
+    <string name="login_no_account">¿No tienes cuenta?</string>
+    <string name="home_greeting">Hola, %1$s</string>
+    <string name="home_balance_label">Saldo disponible</string>
     <string name="home_send_money">Enviar plata</string>
     <string name="home_view_history">Ver historial</string>
-    <string name="home_recent_title">Movimientos recientes</string>
+    <string name="home_recent_title">Últimos movimientos</string>
     <string name="home_sign_out">Cerrar sesión</string>
     <string name="history_title">Historial</string>
     <string name="transaction_received">Recibido</string>
@@ -41,10 +42,21 @@
     <string name="register_phone">Celular</string>
     <string name="register_button">Registrarme</string>
     <string name="send_title">Enviar plata</string>
+    <string name="send_step_search">1. ¿A quién le envías?</string>
+    <string name="send_step_amount">2. ¿Cuánto le envías?</string>
     <string name="send_phone_label">Celular de quien recibe</string>
     <string name="send_search_button">Buscar</string>
-    <string name="send_recipient_found">Le vas a enviar a:</string>
+    <string name="send_recipient_found">Para: %1$s</string>
     <string name="send_amount_label">Monto</string>
     <string name="send_message_label">Mensaje (opcional)</string>
-    <string name="send_confirm_button">Enviar</string>
+    <string name="send_confirm_button">Confirmar envío</string>
+    <string name="home_add_money">Agregar plata</string>
+    <string name="deposit_title">Agregar plata</string>
+    <string name="deposit_amount_label">¿Cuánto quieres consignar?</string>
+    <string name="deposit_quick_amounts">Montos rápidos</string>
+    <string name="deposit_button">Consignar</string>
+    <string name="deposit_note">Consignación simulada: el dinero es de prueba</string>
+    <string name="deposit_error_invalid_amount">Ingresa un monto mayor que 0 con máximo dos decimales</string>
+    <string name="deposit_error_max_amount">El máximo por consignación es $ 2.000.000</string>
+    <string name="deposit_error_failed">No se pudo completar la consignación. Intenta de nuevo</string>
 </resources>
