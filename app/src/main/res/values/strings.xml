@@ -23,4 +23,17 @@
     <string name="login_button">Entrar</string>
     <string name="login_loading">Cargando…</string>
     <string name="login_create_account">Crear cuenta</string>
+    <string name="home_greeting">Hola,</string>
+    <string name="home_balance_label">Tu saldo</string>
+    <string name="home_send_money">Enviar plata</string>
+    <string name="home_view_history">Ver historial</string>
+    <string name="home_recent_title">Movimientos recientes</string>
+    <string name="home_sign_out">Cerrar sesión</string>
+    <string name="history_title">Historial</string>
+    <string name="transaction_received">Recibido</string>
+    <string name="transaction_sent">Enviado</string>
+    <string name="transactions_empty">Aún no tienes movimientos</string>
+    <string name="loading_text">Cargando…</string>
+    <string name="retry_button">Reintentar</string>
+    <string name="back_button">Volver</string>
 </resources>
