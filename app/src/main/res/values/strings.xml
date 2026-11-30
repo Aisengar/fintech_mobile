@@ -36,4 +36,15 @@
     <string name="loading_text">Cargando…</string>
     <string name="retry_button">Reintentar</string>
     <string name="back_button">Volver</string>
+    <string name="register_title">Crear cuenta</string>
+    <string name="register_full_name">Nombre completo</string>
+    <string name="register_phone">Celular</string>
+    <string name="register_button">Registrarme</string>
+    <string name="send_title">Enviar plata</string>
+    <string name="send_phone_label">Celular de quien recibe</string>
+    <string name="send_search_button">Buscar</string>
+    <string name="send_recipient_found">Le vas a enviar a:</string>
+    <string name="send_amount_label">Monto</string>
+    <string name="send_message_label">Mensaje (opcional)</string>
+    <string name="send_confirm_button">Enviar</string>
 </resources>
