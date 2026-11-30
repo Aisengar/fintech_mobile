@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "699404257177",
+    "project_id": "fintechapp-d41af",
+    "storage_bucket": "fintechapp-d41af.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:699404257177:android:527ab53dae2ba1621ef508",
+        "android_client_info": {
+          "package_name": "com.example.fintech_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDSogeA0m0UBaJcmbH4fc7ExPeDK37Bu8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
