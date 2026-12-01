@@ -4,9 +4,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
@@ -33,13 +31,17 @@ fun BrandScreen(
     ) {
         BrandHeader(height = headerHeight, content = header)
 
+        // El contenido empieza justo donde la tarjeta se monta sobre el encabezado.
+        // Así no cubre la parte de arriba y los botones del encabezado (Volver) reciben los toques.
+        val topModifier = Modifier
+            .fillMaxSize()
+            .padding(top = (headerHeight - overlap).coerceAtLeast(0.dp))
+
         // Con scrollable = false el contenido no se desplaza, para poder usar LazyColumn adentro
         val bodyModifier = if (scrollable) {
-            Modifier
-                .fillMaxSize()
-                .verticalScroll(rememberScrollState())
+            topModifier.verticalScroll(rememberScrollState())
         } else {
-            Modifier.fillMaxSize()
+            topModifier
         }
 
         Column(
@@ -48,8 +50,6 @@ fun BrandScreen(
                 .imePadding()
                 .padding(horizontal = 16.dp)
         ) {
-            // El espacio superior deja que la primera tarjeta se monte sobre el encabezado
-            Spacer(modifier = Modifier.height((headerHeight - overlap).coerceAtLeast(0.dp)))
             content()
         }
     }

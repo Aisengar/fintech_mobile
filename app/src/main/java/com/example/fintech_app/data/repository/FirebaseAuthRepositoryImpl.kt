@@ -1,5 +1,4 @@
 package com.example.fintech_app.data.repository
-
 import com.google.firebase.auth.FirebaseAuth
 
 class FirebaseAuthRepositoryImpl : AuthRepository {

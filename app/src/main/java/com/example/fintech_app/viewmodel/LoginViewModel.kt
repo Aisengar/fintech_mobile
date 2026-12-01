@@ -17,7 +17,6 @@ class LoginViewModel : ViewModel() {
     val password = mutableStateOf("")
     val isLoading = mutableStateOf(false)
 
-    // Es un Int? porque guarda el id del texto en strings.xml; la UI es quien lo muestra.
     val errorMessage = mutableStateOf<Int?>(null)
 
     fun changeEmail(newEmail: String) {
@@ -45,13 +44,8 @@ class LoginViewModel : ViewModel() {
         isLoading.value = true
         errorMessage.value = null
 
-        authRepository.signIn(
-            currentEmail,
-            currentPassword,
-            onSuccess = {
-                isLoading.value = false
-                onLoginSuccess()
-            },
+        authRepository.signIn( currentEmail, currentPassword, onSuccess = { isLoading.value = false
+                onLoginSuccess() },
             onError = { exception ->
                 isLoading.value = false
                 Log.e(LOG_TAG, "Error al iniciar sesión", exception)

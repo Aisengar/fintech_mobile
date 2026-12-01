@@ -5,5 +5,5 @@ data class TransactionListItem(
     val counterpartName: String = "",
     val amountInPesos: Double = 0.0,
     val isIncoming: Boolean = false,
-    val createdAtMillis: Long = 0L
+    val createdAtMillis: Long = 0
 )
